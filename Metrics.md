@@ -1,4 +1,4 @@
-The easiest way to see the complete list of metrics collected by the plugin is to visit [ToAppsInfraPayload](https://github.com/Automattic/measure-builds-gradle-plugin/blob/main/measure-builds/src/main/java/com/automattic/android/measure/networking/ToAppsInfraPayload.kt) file.
+The easiest way to see the up-to-date and complete list of metrics collected by the plugin is to visit [ToAppsInfraPayload](https://github.com/Automattic/measure-builds-gradle-plugin/blob/main/measure-builds/src/main/java/com/automattic/android/measure/networking/ToAppsInfraPayload.kt) file.
 
 ### Metrics format
 
